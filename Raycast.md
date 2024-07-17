@@ -4,7 +4,7 @@ Launches a ray from the player's eyes looking for the specified block, when foun
 - **step:** ray step.
 - **block:** the block that is the target of the ray.
 - **condition:** additional conditions for the successful completion of the raycast (Optional field, leave it blank to skip "". Be sure to put a space before the conditions, for example: " if entity @s[tag=raycaster]").
-- **result:** команда яка буде виконуватися при успішному заверншенні рейкасту.
+- **result:** the command that will be run when the raycast is successfully completed.
 
 ### Examples
 Without additional conditions:
