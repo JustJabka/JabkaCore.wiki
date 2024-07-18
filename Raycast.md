@@ -10,11 +10,11 @@ Launches a ray from the player's eyes looking for the specified block, when foun
 Without additional conditions:
 ```hs
 data modify storage jabkacore:main raycast set value {distance:15,step:"0.2",block:"minecraft:dirt",condition:"",result:"say dirt"}
-function jabkacore:start/raycast with storage jabkacore:main raycast
+execute as @a at @s run function jabkacore:start/raycast with storage jabkacore:main raycast
 ```
 
 With additional conditions:
 ```hs
 data modify storage jabkacore:main raycast set value {distance:15,step:"0.2",block:"minecraft:dirt",condition:" if entity @s[tag=raycaster]",result:"say dirt"}
-function jabkacore:start/raycast with storage jabkacore:main raycast
+execute as @a at @s run function jabkacore:start/raycast with storage jabkacore:main raycast
 ```
