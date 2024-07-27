@@ -32,3 +32,9 @@ Search in the inventory **(inventory.0 - inventory.26)**:
 data modify storage jabkacore:main search_item set value {item:"minecraft:dirt",function:"jabkacore:replace"}
 execute as @a run function jabkacore:start/search_item/in_inventory with storage jabkacore:main search_item
 ```
+
+Search in the all slots:
+```hs
+data modify storage jabkacore:main search_item set value {item:"minecraft:dirt",function:"jabkacore:replace"}
+execute as @a run function jabkacore:start/search_item/in_all with storage jabkacore:main search_item
+```
