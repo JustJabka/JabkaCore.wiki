@@ -1,16 +1,25 @@
 # Get Health
-```hs
-# Using store result
-execute store result ... run function jabkacore:api/health/get/<max/current/percent>
 
-# Using scoreboard
+**Inputs:**
+
+Execution as `<players>`: Players from which you want to get health points.
+
+**Outputs:**
+
+Return | Score `@s jabkacore.health.<max/current/percent>`
+
+```hs
 function jabkacore:api/health/get/<max/current/percent>
-scoreboard players get @s jabkacore.health.<max/current/percent>
 ```
 
 # Heal Player
+**Inputs:**
+
+Execution as `<players>`: Players whose will be healed.
+
+Score `$heal jabkacore.health`: Health points to heal players.
+
 ```hs
-# Heal 5 hearts
 scoreboard players set $heal jabkacore.health 10
 function jabkacore:api/health/heal
 ```
