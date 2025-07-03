@@ -9,7 +9,7 @@ Return | Score `$out jabkacore.math`
 
 ## Square Root
 
-```hs
+```mcfunction
 scoreboard players set $in jabkacore.math 65536
 function jabkacore:api/math/sqrt/calc
 ```
@@ -22,13 +22,13 @@ function jabkacore:api/math/sqrt/calc
 > Trigonometric functions are shifted by 1 digit for greater accuracy (example: 180 → 1800)
 
 ### Cos
-```hs
+```mcfunction
 scoreboard players set $in jabkacore.math 1800
 function jabkacore:api/math/cos/calc
 ```
 
 ### Sin
-```hs
+```mcfunction
 scoreboard players set $in jabkacore.math 1800
 function jabkacore:api/math/sin/calc
 ```
