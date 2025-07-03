@@ -8,7 +8,7 @@ Execution as `<players>`: Players from which you want to get health points.
 
 Return | Score `@s jabkacore.health.<max/current/percent>`
 
-```hs
+```mcfunction
 function jabkacore:api/health/get/<max/current/percent>
 ```
 
@@ -19,7 +19,7 @@ Execution as `<players>`: Players whose will be healed.
 
 Score `$heal jabkacore.health`: Health points to heal players.
 
-```hs
+```mcfunction
 scoreboard players set $heal jabkacore.health 10
 function jabkacore:api/health/heal
 ```
