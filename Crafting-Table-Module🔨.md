@@ -1,3 +1,5 @@
+# ⚠️ This feature was removed because this module need rewrite
+
 # Custom Recipes
 Firstly download `recipe_generator.py`, after that run this file with Python. Create a `.mcfunction` file and copy the commands generated in `recipe_generator.py` into it and than move this function to your datapack.
 
