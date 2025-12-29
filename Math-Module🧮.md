@@ -1,4 +1,7 @@
 # Calculate
+
+## Square Root
+
 **Inputs:**
 
 Score `$in jabkacore.math`
@@ -7,11 +10,26 @@ Score `$in jabkacore.math`
 
 Return | Score `$out jabkacore.math`
 
-## Square Root
-
 ```mcfunction
 scoreboard players set $in jabkacore.math 65536
 function jabkacore:api/math/sqrt/calc
+```
+
+## Power
+
+**Inputs:**
+
+- Score `$in jabkacore.math`: base number
+- Score `$n jabkacore.math`: the power
+
+**Outputs:**
+
+Return | Score `$out jabkacore.math`
+
+```mcfunction
+scoreboard players set $in jabkacore.math 11
+scoreboard players set $n jabkacore.math 2
+function jabkacore:api/math/power/calc
 ```
 
 
