@@ -2,24 +2,24 @@
 
 Check Drowning Effect
 ```mcfunction
-execute if score @s jabkacore.effect.drowning matches 1
+execute if score @s justlib.effect.drowning matches 1
 ```
 
 ## Freezing Effect❄️
 
 Check Freezing Effect
 ```mcfunction
-execute if score @s jabkacore.effect.freezing matches 1
+execute if score @s justlib.effect.freezing matches 1
 ```
 
 ## Give Effect
 ```mcfunction
-function jabkacore:api/effect/<drowning/freezing>/give
+function justlib:api/effect/<drowning/freezing>/give
 ```
 
 ## Clear Effect
 ```hs
-function jabkacore:api/effect/<drowning/freezing>/clear
+function justlib:api/effect/<drowning/freezing>/clear
 ```
 
 > [!IMPORTANT]  

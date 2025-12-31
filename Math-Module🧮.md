@@ -4,32 +4,32 @@
 
 **Inputs:**
 
-Score `$in jabkacore.math`
+Score `$in justlib.math`
 
 **Outputs:**
 
-Return | Score `$out jabkacore.math`
+Return | Score `$out justlib.math`
 
 ```mcfunction
-scoreboard players set $in jabkacore.math 65536
-function jabkacore:api/math/sqrt/calc
+scoreboard players set $in justlib.math 65536
+function justlib:api/math/sqrt/calc
 ```
 
 ## Power
 
 **Inputs:**
 
-- Score `$in jabkacore.math`: base number
-- Score `$n jabkacore.math`: the power
+- Score `$in justlib.math`: base number
+- Score `$n justlib.math`: the power
 
 **Outputs:**
 
-Return | Score `$out jabkacore.math`
+Return | Score `$out justlib.math`
 
 ```mcfunction
-scoreboard players set $in jabkacore.math 11
-scoreboard players set $n jabkacore.math 2
-function jabkacore:api/math/power/calc
+scoreboard players set $in justlib.math 11
+scoreboard players set $n justlib.math 2
+function justlib:api/math/power/calc
 ```
 
 
@@ -41,12 +41,12 @@ function jabkacore:api/math/power/calc
 
 ### Cos
 ```mcfunction
-scoreboard players set $in jabkacore.math 1800
-function jabkacore:api/math/cos/calc
+scoreboard players set $in justlib.math 1800
+function justlib:api/math/cos/calc
 ```
 
 ### Sin
 ```mcfunction
-scoreboard players set $in jabkacore.math 1800
-function jabkacore:api/math/sin/calc
+scoreboard players set $in justlib.math 1800
+function justlib:api/math/sin/calc
 ```
