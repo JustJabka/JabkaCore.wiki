@@ -8,7 +8,7 @@ I wanted to find a middle ground between optimization, develop time, and simplic
 
 ## Architecture
 
-This library has a modular structure that separates the API and internal components. This makes it easy to maintain the library and import only the necessary modules into projects, which allows to reduce the file size and decreases the load on the server.
+This library has a modular structure that separates the API and internal components. This makes it easy to maintain the library and [import only the necessary modules](https://github.com/JustJabka/JustLib/wiki/About%E2%9D%93#using-cli-recommended) into projects, which allows to reduce the file size and decreases the load on the server.
 
 Good example of this architecture is the [Health Module](https://github.com/JustJabka/JustLib/wiki/Health-Module%E2%9D%A4%EF%B8%8F):
 ```sh
