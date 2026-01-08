@@ -49,3 +49,28 @@ Meaning of scoreboard prefixes and examples:
 - `#` - Used internally. After the function ends, this value is no longer used and will be overwritten by another function (`#temp main`, `#distance main`).
 - `$` - Used in api requests (`$in justlib.math`, `$out justlib.math`).
 - `*` - Can be changed by the player in the game using a dialog, function, trigger, etc. (datapack config).
+
+# Installation
+
+## Using CLI (Recommended)
+
+The key advantage of this method is that you select only needed modules, without any unnecessary stuff💅
+
+1. Clone the repository: `git clone https://github.com/JustJabka/JustLib.git` (or simply click “Code” > “Download ZIP”).
+2. Open the utils directory.
+3. Install requirements (`pip install -r requirements.txt`).
+4. Run `python justlib-builder -m shared health ... etc.` (you can list all commands by running `python justlib-builder --help`).
+
+## From release
+
+Justlib releases are available on [Modrinth](https://modrinth.com/datapack/justlib/versions). In each release, you will find datapack and resourcepack.
+
+> [!NOTE]
+> Please note that while the datapacks from releases are stable, they might not include the very latest features or fixes that are available in the source code. If you want the most up-to-date version of JustLib, consider installing from source.
+
+## From source 
+
+```shell
+git clone https://github.com/JustJabka/JustLib.git
+cd JustLib
+```
