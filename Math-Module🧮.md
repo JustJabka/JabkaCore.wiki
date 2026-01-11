@@ -37,7 +37,7 @@ function justlib:api/math/power/calc
 ## Trigonometry
 
 > [!IMPORTANT]
-> Trigonometric functions are shifted by 1 digit for greater accuracy (example: 180 → 1800)
+> Trigonometric functions are shifted by 1 digit for greater accuracy (example: 180 → 1800).
 
 ### Cos
 ```mcfunction

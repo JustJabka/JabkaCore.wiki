@@ -3,11 +3,11 @@
 ## Unit Vector (WASD detection)
 
 > [!TIP]
-> Unit Vector is very useful for creating custom vehicles
+> Unit Vector is very useful for creating custom vehicles.
 
 **Inputs:**
 
-Execution as at `<players>`: Players from which you want to get unit vector.
+Execution `as at <players>`: Players from which you want to get unit vector.
 
 **Outputs:**
 
@@ -35,7 +35,7 @@ data modify entity @s Motion[2] set from storage justlib:main movement.unit_vec[
 
 **Inputs:**
 
-- Execution as `<players>`: Players you want to give motion to.
+- Execution `as <players>`: Players you want to give motion to.
 - Score `$x justlib.movement`: Motion along the x-axis.
 - Score `$y justlib.movement`: Motion along the y-axis.
 - Score `$z justlib.movement`: Motion along the z-axis.
@@ -64,7 +64,7 @@ function justlib:api/movement/motion/add_rotated
 ```
 
 > [!NOTE]
-> If you need to set a player's motion rather than adding it, you can use functions `justlib:api/movement/motion/set` and `justlib:api/movement/motion/set_rotated` instead of `.../motion/add` and `.../motion/add_rotated`
+> If you need to set a player's motion rather than adding it, you can use functions `justlib:api/movement/motion/set` and `justlib:api/movement/motion/set_rotated` instead of `.../motion/add` and `.../motion/add_rotated`.
 
 > [!IMPORTANT]
 > `$x`, `$y`, and `$z` are the strength in blocks/tick to launch the player in the local directions. A `$z` of 10000 will push the player forward at 1 block/tick.
@@ -73,7 +73,7 @@ function justlib:api/movement/motion/add_rotated
 
 **Inputs:**
 
-Execution as at `<players>`: Players you want to reset the motion.
+Execution `as at <players>`: Players you want to reset the motion.
 
 ```mcfunction
 execute as @a at @s run function justlib:api/movement/motion/reset

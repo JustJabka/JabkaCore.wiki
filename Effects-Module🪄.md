@@ -18,7 +18,7 @@ function justlib:api/effect/<drowning/freezing>/give
 ```
 
 ## Clear Effect
-```hs
+```mcfunction
 function justlib:api/effect/<drowning/freezing>/clear
 ```
 

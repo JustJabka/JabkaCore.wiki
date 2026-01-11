@@ -2,7 +2,7 @@
 
 **Inputs:**
 
-Execution as `<players>`: Players from which you want to get health points.
+Execution `as <players>`: Players from which you want to get health points.
 
 **Outputs:**
 
@@ -15,7 +15,7 @@ function justlib:api/health/get/<max/current/percent>
 # Heal Player
 **Inputs:**
 
-Execution as `<players>`: Players whose will be healed.
+Execution `as <players>`: Players whose will be healed.
 
 Score `$heal justlib.health`: Health points to heal players.
 
