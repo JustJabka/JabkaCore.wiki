@@ -58,8 +58,10 @@ setblock ~ ~ ~ minecraft:campfire[lit=false,facing=east]{Items:[\
     {id:"minecraft:poisonous_potato",count:1,Slot:2b,components:{"minecraft:custom_data":{"justlib.clear":true},"!minecraft:item_model":{}}},\
     {id:"minecraft:poisonous_potato",count:1,Slot:3b,components:{"minecraft:custom_data":{"justlib.clear":true},"!minecraft:item_model":{}}},\
 ]}
-# unless entity @s[type=minecraft:marker] is very important in this case, without it a bug will occur when updating the block state!
-execute unless entity @s[type=minecraft:marker] align xyz run summon minecraft:marker ~0.5 ~ ~0.5 {\
+# this return is very important in this case, without it a bug will occur when updating the block state!
+execute if entity @s[type=minecraft:marker,tag=justlib.block] run return fail
+
+execute align xyz run summon minecraft:marker ~0.5 ~ ~0.5 {\
     Tags:["justlib.block"],\
     data:{"justlib.block.place":"example:slab/place","justlib.block.loot_table":"example:blocks/slab"}\
 }
