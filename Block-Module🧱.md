@@ -48,6 +48,9 @@ execute align xyz run summon minecraft:item_display ~0.5 ~0.5 ~0.5 {\
 }
 ```
 
+> [!TIP]
+> Optionally, you can specify the `justlib.block.destroy` parameter in the data and provide a function to be run after the block destruction. This is very useful for creating multiblock structures.
+
 If you are creating a half block using `campfire` as a template, you need to use `marker` instead of `item_display`. In this case, you need to specify the parameter not only `justlib.block.loot_table` but also `justlib.block.place` in the data.
 
 ```mcfunction
