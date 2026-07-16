@@ -94,3 +94,44 @@ function justlib:api/shared/tp_kill
 
 > [!TIP]
 > This is useful when you need to kill the entity without leaving any traces (death particles, XP, loot, etc.).
+
+# PS (Player Storage)
+
+PS bypasses the restriction of modifying a player's date by using data storage that stores player IDs as keys, effectively creating a separate data container for each player
+
+More info: https://www.youtube.com/watch?v=R4rCHplNkEw&t=235s
+
+## Get
+
+**Inputs:**
+
+Execution `as <players>`: Player whose data you want to get.
+
+**Outputs:**
+
+Storage `justlib:main player_data`
+
+```mcfunction
+execute as @a run function justlib:api/shared/ps/get
+execute if data storage justlib:main player_data."foo:bar" run say player has foo:bar data
+```
+
+> [!CAUTION]
+> **FUCKING NEVER** call `ps/get` inside custom effect events!
+>
+> Effects already run within the player’s context and use `player_data` under the hood. If you call `get` inside any event, you will overwrite the current context stack, which will cause desync and completely break the effect queue.
+
+## Save
+
+**Inputs:**
+
+Execution `as <players>`: Player whose data you want to save.
+
+```mcfunction
+function justlib:api/shared/ps/get
+data modify storage justlib:main player_data."foo:bar" set value true
+function justlib:api/shared/ps/save
+```
+
+> [!IMPORTANT]
+> Always call `ps/save` after modifying player data. Otherwise, your changes will be lost the next time `ps/get` is called.
